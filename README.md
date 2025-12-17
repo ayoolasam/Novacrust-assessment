@@ -1,36 +1,115 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Novacrust Assessment
+
+A Next.js-based web application for a simple Ethereum checkout flow. This project demonstrates a user interface for sending ETH to a specified address, with a success confirmation screen.
+
+## Features
+
+- **Checkout Flow**: Displays an Ethereum address, amount, network, and wallet details for sending ETH.
+- **Success Confirmation**: Shows transaction processing status and a unique transaction ID.
+- **Responsive Design**: Built with Tailwind CSS for a clean, mobile-friendly interface.
+- **TypeScript Support**: Fully typed with TypeScript for better development experience.
+- **Custom Fonts**: Uses Outfit and Instrument Sans fonts for a modern look.
+
+## Tech Stack
+
+- **Framework**: Next.js 16
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Fonts**: Outfit, Instrument Sans (via Next.js font optimization)
+- **Linting**: ESLint
+- **Formatting**: Prettier
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js (version 18 or higher)
+- npm, yarn, pnpm, or bun
+
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone <repository-url>
+   cd novacrust
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+### Running the Application
+
+1. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+2. Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+### Build for Production
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm run build
+npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Linting and Formatting
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Lint the code: `npm run lint`
+- Format the code: `npm run format`
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Project Structure
 
-## Learn More
+```
+novacrust/
+├── app/
+│   ├── components/
+│   │   ├── Checkout.tsx      # Main checkout component
+│   │   ├── EthAddress.tsx    # ETH address input/display screen
+│   │   └── Success.tsx       # Success confirmation screen
+│   ├── assets/
+│   │   ├── icons/            # SVG icons
+│   │   └── logos/            # Logo images
+│   ├── globals.css           # Global styles and Tailwind config
+│   ├── layout.tsx            # Root layout
+│   └── page.tsx              # Home page
+├── public/                   # Static assets
+├── package.json
+├── tsconfig.json
+├── next.config.ts
+├── postcss.config.mjs
+└── eslint.config.mjs
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Components Overview
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Checkout**: Manages the state between the address input and success screens.
+- **EthAddress**: Displays the ETH address, amount (100 ETH), network (ETH), and wallet type. Includes copy buttons and informational text.
+- **Success**: Shows a success message, transaction ID, and a back button.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Customization
 
-## Deploy on Vercel
+- Update the ETH address, amount, network, and transaction ID in the respective components as needed.
+- Modify colors and fonts in `globals.css`.
+- Add more screens or features by extending the Checkout component's state management.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Deployment
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This app can be deployed on Vercel, Netlify, or any platform supporting Next.js. For Vercel:
+
+1. Push your code to a Git repository.
+2. Connect the repository to Vercel.
+3. Deploy automatically.
+
+## Contributing
+
+This is an assessment project. For contributions, please follow standard practices:
+- Use TypeScript for type safety.
+- Run `npm run lint` and `npm run format` before committing.
+- Ensure responsive design on mobile and desktop.
+
+## License
+
+This project is for assessment purposes only.
